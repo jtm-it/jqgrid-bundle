@@ -1,17 +1,17 @@
 {
-    "name": "jtmsa/jqgrid-bundle",
+    "name": "jtm-it/jqgrid-bundle",
     "description": "Symfony bundle for a powerful ajax-enabled grid - jqGrid or free jqGrid.",
     "keywords": ["symfony", "jqgrid", "grid", "ajax", "bundle"],
     "type": "symfony-bundle",
     "license": "MIT",
     "support": {
-        "source": "https://github.com/jtmsa/jqgrid-bundle",
-        "issues": "https://github.com/jtmsa/jqgrid-bundle"
+        "source": "https://github.com/jtm-it/jqgrid-bundle",
+        "issues": "https://github.com/jtm-it/jqgrid-bundle"
     },
     "authors": [
         {
             "name": "JTM SA",
-            "homepage": "https://github.com/jtmsa"
+            "homepage": "https://github.com/jtm-it"
         }
     ],
   "require": {
